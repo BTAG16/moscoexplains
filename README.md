@@ -8,7 +8,8 @@ Live URL: https://btag16.github.io/moscoexplains/
 
 - `index.html` — all text, links and page structure
 - `css/style.css` — all styling. Colours, fonts and spacing are CSS variables at the top
-- `js/main.js` — video play button only. The page works without JavaScript
+- `js/main.js` — video play button only. Without JavaScript the video uses the browser's own controls
+- `assets/fonts/` — Bebas Neue and Figtree, stored here so nothing loads from Google
 - `assets/images/` — hero, avatar, video poster (WebP)
 - `assets/video/explainer.mp4` — brand film
 - `assets/social-preview.jpg` — 1200x630 share image
@@ -21,21 +22,21 @@ button labels and section headings are all plain text there.
 
 ## Edit a link
 
-In `index.html`, find the button or card and replace the address inside
+In `index.html`, find the button and replace the address inside
 `href="..."`. Keep the quotes.
 
-- Main button: search for `Get the free guides`
+- Drive folder: used twice, search for `Get the free guides` and `Open the folder`
+- Affiliate link: search for `See the engine`
 - Follow button: search for `Follow @moscoexplains`
 
-## Add a card
+## Add an item to "What's inside"
 
-In `index.html`, copy one whole card block (from the `<!-- Card` comment
-to its `</a>`), paste it inside `<div class="inside-grid">`, then change
-the title, line and link. The three cards link to the main Drive folder.
+In `index.html`, copy one whole `<li>...</li>` block inside
+`<ul class="inside-list">`, paste it below, then change the title and line.
 
 ## Replace the video
 
-Put the new file at `assets/video/explainer.mp4` (H.264 MP4, under 1.5 MB)
+Put the new file at `assets/video/explainer.mp4` (H.264 MP4, ideally under 3 MB)
 and a bright poster frame at `assets/images/video-poster.webp`.
 
 ## Replace the hero or avatar
@@ -50,6 +51,6 @@ red `#E0313F`, deep red `#6E0F1A`. Headings Bebas Neue, body Figtree.
 
 ## Publish
 
-Copy this whole folder's contents to the root of the GitHub repository
-`BTAG16/moscoexplains` (main branch). GitHub Pages serves it at the live URL.
-Use relative paths only, because the site runs in a subfolder.
+Push or merge changes into the `main` branch. GitHub Pages updates the live
+site within a few minutes. Use relative paths only, because the site runs in a
+subfolder.
